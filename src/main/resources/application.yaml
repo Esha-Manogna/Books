@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: Lab6
+server:
+ port: 8081
